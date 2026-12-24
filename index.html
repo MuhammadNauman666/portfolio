@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Nauman | Game UI/UX Designer</title>
+<meta name="description" content="Portfolio of Muhammad Nauman, a senior UI/UX designer and 2D/3D game artist in Lahore. Five mobile game UI/UX projects: Moto Master, Paw Puzzle, Idle Burger Tycoon, TileSort and Mech Robot War.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4F3EF;--card:#fff;--ink:#101114;--muted:#5C606B;--line:#E3E1DA;--violet:#5B3DF5;--lime:#D4F36B;--display:"Sora",system-ui,sans-serif;--body:"Inter",system-ui,sans-serif;--r:28px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+img{max-width:100%;display:block}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1.05;letter-spacing:-.03em;text-wrap:balance}
+.wrap{width:min(1200px,100% - 32px);margin-inline:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:12px;z-index:10;margin-top:12px}
+.nav .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;background:rgba(255,255,255,.85);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:999px;padding:6px 6px 6px 22px}
+.nav .logo{font-family:var(--display);font-weight:800;text-decoration:none;letter-spacing:-.02em}
+.nav .links{display:flex;gap:2px;align-items:center}
+.nav .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;text-decoration:none;color:var(--muted);font-weight:500;font-size:15px}
+.nav .links a:hover{background:var(--bg);color:var(--ink)}
+.nav .links a.hire{background:var(--ink);color:#fff}
+.nav .links a.hire:hover{background:var(--violet)}
+@media (max-width:640px){.nav .links a:not(.hire){display:none}}
+</style>
+<div class="nav"><div class="wrap"><div class="bar">
+  <a class="logo" href="#top">Nauman.</a>
+  <nav class="links" aria-label="Sections"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a class="hire" href="#contact">Hire me</a></nav>
+</div></div></div>
+
+<style>
+.hero{padding:64px 0 8px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;background:var(--card);border:1px solid var(--line);border-radius:999px;font-size:14px;font-weight:500}
+.pill::before{content:"";width:8px;height:8px;border-radius:50%;background:#2DC76D}
+.hero h1{font-size:clamp(42px,8vw,104px);font-weight:800;margin-top:24px;max-width:15ch}
+.hero h1 em{font-style:normal;color:var(--violet)}
+.hero .sub{max-width:58ch;color:var(--muted);font-size:20px;margin:24px 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);transition:transform .15s,background .15s,color .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.main{background:var(--violet);border-color:var(--violet);color:#fff}
+.btn.main:hover{background:#4a2fe0}
+.facts{margin:36px 0 0;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:baseline;color:var(--muted);font-size:16px}.facts b{font-family:var(--display);font-size:28px;color:var(--ink);letter-spacing:-.03em}.facts span{color:var(--line)}
+</style>
+<main id="top">
+<div id="home">
+<section class="hero">
+  <div class="wrap">
+    <div class="pill">Open to game UI/UX roles / Lahore, Pakistan</div>
+    <h1>I design mobile games players <em>understand</em> at a glance.</h1>
+    <p class="sub">Muhammad Nauman, senior UI/UX designer and 2D/3D game artist. Menus, stores, icons and HUDs for mobile games, built in Unity so they work the way they were drawn.</p>
+    <div class="cta"><a class="btn main" href="#work">See my games</a><a class="btn" href="https://behance.net/muhammadnauman66">Behance</a></div>
+    <p class="facts"><b>9</b> years<span>/</span><b>5</b> studios and agencies<span>/</span><b>5</b> mobile games shown below</p>
+  </div>
+</section>
+
+<style>
+.sec{padding:80px 0 24px}
+.eyebrow{font-weight:600;font-size:14px;color:var(--violet);letter-spacing:.08em;text-transform:uppercase}
+.sec h2.big{font-size:clamp(34px,5vw,60px);font-weight:800;margin-top:8px}
+[hidden]{display:none!important}
+.proj.p1{background:#FFE7C9}
+.proj.p2{background:#FFD9D4}
+.proj.p3{background:#D9ECD2}
+.proj.p4{background:#EBD5C1}
+.proj.p5{background:#D3E6F8}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.meta span{padding:6px 14px;background:rgba(255,255,255,.7);border-radius:999px;font-size:14px;font-weight:500}
+.meta .k{background:var(--ink);color:#fff}
+.pcards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:32px}
+.pcards .pcard:last-child:nth-child(odd){grid-column:1/-1}
+.pcard{display:flex;flex-direction:column;border-radius:32px;overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .2s}
+.pcard:hover{transform:translateY(-4px)}
+.pcard .cover{margin:16px 16px 0;border-radius:22px;overflow:hidden;background:#fff}
+.pcard .cover img{width:100%;height:auto;aspect-ratio:1200/702;object-fit:cover}
+.pcard .body{padding:20px 26px 28px;display:flex;flex-direction:column;flex:1}
+.pcard .top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.pcard .no{font-weight:600;font-size:14px;letter-spacing:.1em;opacity:.65}
+.pcard .count{padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.7);font-size:13px;font-weight:600}
+.pcard h3{font-size:clamp(32px,4vw,46px);font-weight:800;margin-top:8px}
+.pcard .go{margin-top:auto;padding-top:20px;font-weight:600;font-size:16px}
+.pcard:hover .go{color:var(--violet)}
+@media (max-width:860px){.pcards{grid-template-columns:1fr}}
+.pview{padding:36px 0 24px}
+.back{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:999px;background:var(--card);border:1px solid var(--line);text-decoration:none;font-weight:600;font-size:15px}
+.back:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pv-head{margin-top:20px;border-radius:36px;padding:clamp(24px,4vw,56px)}
+.pv-head .no{font-weight:600;font-size:14px;letter-spacing:.1em;opacity:.65}
+.pv-head h1{font-size:clamp(44px,8vw,104px);font-weight:800;margin-top:6px}
+.pv-head p{margin:20px 0 0;font-size:19px;max-width:60ch}
+.pv-imgs{display:grid;gap:36px;margin-top:36px;justify-items:center}
+.pv-imgs figure{margin:0;width:min(960px,100%)}
+.zoom{display:block;width:100%;border:0;padding:0;background:#fff;border-radius:24px;overflow:hidden;cursor:zoom-in;box-shadow:0 1px 0 var(--line),0 0 0 1px var(--line)}
+.zoom img{width:100%;height:auto}
+.pv-imgs figcaption{margin-top:12px;font-weight:600;font-size:15px;color:var(--muted);text-align:center}
+.pv-foot{margin-top:40px;text-align:center}
+</style>
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="eyebrow">Selected work</div>
+    <h2 class="big">Five mobile games, UI/UX by me.</h2>
+    <div class="pcards">
+      <a class="pcard proj p3" id="moto-master" href="#p-moto-master">
+        <div class="cover"><img src="img/moto-hero.webp" alt="Moto Master title art and game description" width="1200" height="702" loading="lazy"></div>
+        <div class="body">
+          <div class="top"><span class="no">01 / MOBILE</span><span class="count">5 images</span></div>
+          <h3>Moto Master</h3>
+          <div class="meta"><span class="k">UI/UX design</span><span>Offers and store</span><span>Lucky wheel</span><span>Menus</span><span>Avatars</span><span>Icons</span><span>Screw levels</span></div>
+          <span class="go">View project &rarr;</span>
+        </div>
+      </a>
+      <a class="pcard proj p1" id="paw-puzzle" href="#p-paw-puzzle">
+        <div class="cover"><img src="img/paw-hero.webp" alt="Paw Puzzle game UI/UX title and about-the-game panel" width="1200" height="702" loading="lazy"></div>
+        <div class="body">
+          <div class="top"><span class="no">02 / MOBILE</span><span class="count">5 images</span></div>
+          <h3>Paw Puzzle</h3>
+          <div class="meta"><span class="k">UI/UX design</span><span>Chapters</span><span>Offers and store</span><span>Popups</span><span>HUD</span><span>Icons</span><span>Sprite sheets</span></div>
+          <span class="go">View project &rarr;</span>
+        </div>
+      </a>
+      <a class="pcard proj p2" id="idle-burger-tycoon" href="#p-idle-burger-tycoon">
+        <div class="cover"><img src="img/burger-hero.webp" alt="Idle Burger Tycoon title art and game description" width="1200" height="702" loading="lazy"></div>
+        <div class="body">
+          <div class="top"><span class="no">03 / MOBILE</span><span class="count">3 images</span></div>
+          <h3>Idle Burger Tycoon</h3>
+          <div class="meta"><span class="k">UI/UX design</span><span>Offers and store</span><span>VIP and premium packs</span><span>Icons</span><span>Buttons</span></div>
+          <span class="go">View project &rarr;</span>
+        </div>
+      </a>
+      <a class="pcard proj p4" id="tilesort" href="#p-tilesort">
+        <div class="cover"><img src="img/tile-hero.webp" alt="TileSort match puzzle game title and about panel" width="1200" height="702" loading="lazy"></div>
+        <div class="body">
+          <div class="top"><span class="no">04 / MOBILE</span><span class="count">5 images</span></div>
+          <h3>TileSort</h3>
+          <div class="meta"><span class="k">UI/UX design</span><span>Main screens</span><span>Gameplay</span><span>Level complete</span><span>Out of moves</span><span>UI kit</span></div>
+          <span class="go">View project &rarr;</span>
+        </div>
+      </a>
+      <a class="pcard proj p5" id="mech-robot-war" href="#p-mech-robot-war">
+        <div class="cover"><img src="img/mech-loading.webp" alt="Mech Robot War loading screen with three robots" width="1200" height="675" loading="lazy"></div>
+        <div class="body">
+          <div class="top"><span class="no">05 / MOBILE</span><span class="count">8 images</span></div>
+          <h3>Mech Robot War</h3>
+          <div class="meta"><span class="k">UI/UX design</span><span>Loading</span><span>Robot selection</span><span>Robot details</span><span>HUD</span><span>Results</span><span>Rewards</span></div>
+          <span class="go">View project &rarr;</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<style>
+.jobs{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:8px 32px}
+.job{display:grid;grid-template-columns:220px 1fr;gap:24px;padding:28px 0;border-bottom:1px solid var(--line)}
+.job:last-child{border-bottom:0}
+.job .when{font-weight:600;font-size:15px;color:var(--muted)}
+.job .when b{display:block;color:var(--ink);font-family:var(--display);font-size:18px;margin-top:2px}
+.job h3{font-size:24px;font-weight:700;letter-spacing:-.02em}
+.job ul{margin:10px 0 0;padding-left:20px;color:var(--muted);font-size:16px}
+.job li{margin-bottom:4px}
+.now{display:inline-block;margin-left:8px;padding:2px 10px;background:var(--lime);border-radius:999px;font-size:12px;font-weight:600;vertical-align:middle;letter-spacing:0;color:var(--ink)}
+@media (max-width:700px){.job{grid-template-columns:1fr;gap:6px}.jobs{padding:4px 20px}}
+</style>
+<section class="sec" id="experience">
+  <div class="wrap">
+    <div class="eyebrow">Experience</div>
+    <h2 class="big">Nine years, five teams.</h2>
+    <div class="jobs">
+      <article class="job"><div class="when">03/2023 - Present<b>Arcadian Lab</b></div><div><h3>Senior UI/UX Designer and 2D Game Artist<span class="now">Current</span></h3><ul><li>Work with designers, developers and artists so the UI/UX matches the overall project vision.</li><li>Build wireframes, mockups and prototypes to communicate design concepts.</li><li>Keep visual style consistent with the art direction across projects.</li></ul></div></article>
+      <article class="job"><div class="when">08/2020 - 02/2023<b>Raven Games</b></div><div><h3>UI/UX Artist</h3><ul><li>Mentored junior UI artists and supported their skill development.</li><li>Improved post-production workflow efficiency by 100% by developing a new archiving system.</li><li>Worked closely with developers to ensure technical feasibility and a strong user experience.</li></ul></div></article>
+      <article class="job"><div class="when">02/2020 - 07/2020<b>Evolutionary Studios</b></div><div><h3>Senior Game Designer</h3><ul><li>Designed and implemented UI and UX elements that matched the game's artistic vision.</li><li>Worked with developers on dynamic lighting and shading that added depth and immersion.</li><li>Led concept art for new game features.</li></ul></div></article>
+      <article class="job"><div class="when">08/2018 - 01/2020<b>Xertz Game Studio</b></div><div><h3>UX Designer and 3D Artist</h3><ul><li>Created intuitive UI/UX designs and managed game flow mechanics for mobile and online games.</li><li>Used color theory to build a unified visual style for the game's audience.</li><li>Developed 3D environments with realistic lighting.</li></ul></div></article>
+      <article class="job"><div class="when">08/2017 - 08/2018<b>Loadedbits</b></div><div><h3>Graphic Designer</h3><ul><li>Produced banners, posters and digital assets in Adobe Photoshop and Illustrator.</li><li>Worked with marketing and product teams to keep visuals on brand.</li></ul></div></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.sk{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.sk h3{font-size:22px;font-weight:700}
+.sk ul{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.sk li{padding:8px 14px;background:var(--bg);border-radius:999px;font-size:15px;font-weight:500}
+@media (max-width:860px){.skills{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="skills">
+  <div class="wrap">
+    <div class="eyebrow">Skills</div>
+    <h2 class="big">What I bring to a team.</h2>
+    <div class="skills">
+      <div class="sk"><h3>Design</h3><ul><li>Game UI/UX design</li><li>Game design</li><li>Wireframes, mockups and prototypes</li><li>Color theory and visual style</li></ul></div>
+      <div class="sk"><h3>Tools</h3><ul><li>Unity (Canvas, Animator)</li><li>Figma</li><li>Adobe Photoshop</li><li>Adobe Illustrator</li></ul></div>
+      <div class="sk"><h3>Assets</h3><ul><li>2D game assets</li><li>3D game assets</li><li>Icons and buttons</li><li>Sprite sheets</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{margin-top:56px;background:var(--ink);color:#fff;border-radius:40px;padding:clamp(28px,5vw,64px);display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.contact h2{font-size:clamp(38px,6vw,76px);font-weight:800}
+.contact h2 em{font-style:normal;color:var(--lime)}
+.contact p{color:#B9BCC6;margin:16px 0 0;max-width:48ch}
+.cl{display:grid;gap:10px}
+.cl a,.cl div{display:flex;flex-direction:column;gap:2px;padding:14px 20px;border-radius:20px;background:rgba(255,255,255,.08);text-decoration:none;font-size:16px;min-height:60px;justify-content:center}
+.cl a:hover{background:rgba(255,255,255,.16)}
+.cl small{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--lime);font-weight:600}
+footer{padding:32px 0 48px;text-align:center;color:var(--muted);font-size:14px}
+@media (max-width:860px){.contact{grid-template-columns:1fr}}
+</style>
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div><h2>Let's make your game <em>feel great</em>.</h2><p>I'm looking for a game UI/UX role, on-site, hybrid or remote. If you are building a mobile game and need menus, stores or icons players understand at a glance, send me a message.</p></div>
+      <div class="cl">
+        <a href="mailto:muhammad.nauman711@gmail.com"><small>Email</small>muhammad.nauman711@gmail.com</a>
+        <a href="tel:+923087037339"><small>Phone</small>+92 308 7037339</a>
+        <a href="https://behance.net/muhammadnauman66"><small>Behance</small>behance.net/muhammadnauman66</a>
+        <a href="https://linkedin.com/in/muhammad-nauman-25a31a181/"><small>LinkedIn</small>Muhammad Nauman</a>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<section class="pview" id="p-moto-master" data-title="Moto Master, game UI/UX by Muhammad Nauman" hidden>
+  <div class="wrap">
+    <a class="back" href="#moto-master">&larr; Back to main page</a>
+    <div class="pv-head proj p3">
+      <div class="no">01 / MOBILE</div>
+      <h1>Moto Master</h1>
+      <div class="meta"><span class="k">UI/UX design</span><span>Offers and store</span><span>Lucky wheel</span><span>Menus</span><span>Avatars</span><span>Icons</span><span>Screw levels</span></div>
+      <p>A relaxing 3D mechanical puzzle where players unscrew bolts in the right order, remove panels and rebuild motorcycles piece by piece.</p>
+    </div>
+    <div class="pv-imgs">
+        <figure><button class="zoom" type="button" data-cap="Moto Master, title and overview"><img src="img/moto-hero.webp" alt="Moto Master title art and game description" width="1200" height="702" loading="lazy"></button><figcaption>Title and overview</figcaption></figure>
+        <figure><button class="zoom" type="button" data-cap="Moto Master, offers and store"><img src="img/moto-store.webp" alt="Moto Master shop screens, rider's offer, rookie bundle and lucky wheel" width="1200" height="1697" loading="lazy"></button><figcaption>Offers and store</figcaption></figure>
+        <figure><button class="zoom" type="button" data-cap="Moto Master, menus"><img src="img/moto-menus.webp" alt="Moto Master daily reward, prime chest and avatar menus" width="1200" height="963" loading="lazy"></button><figcaption>Menus</figcaption></figure>
+        <figure><button class="zoom" type="button" data-cap="Moto Master, icons and buttons"><img src="img/moto-icons.webp" alt="Moto Master tool icons, gem icons and buttons" width="1200" height="681" loading="lazy"></button><figcaption>Icons and buttons</figcaption></figure>
+        <figure><button class="zoom" type="button" data-cap="Moto Master, screw levels"><img src="img/moto-levels.webp" alt="Moto Master screw level screens" width="1200" height="1192" loading="lazy"></button><figcaption>Screw levels</figcaption></figure>
+    </div>
+    <div class="pv-foot"><a class="back" href="#moto-master">&larr; Back to main page</a></div>
+  </div>
+</section>
+
+<section class="pview" id="p-paw-puzzle" data-title="Paw Puzzle, game UI/UX by Muhammad Nauman" hidden>
+  <div class="wrap">
+    <a class="back" href="#paw-puzzle">&larr; Back to main page</a>
+    <div class="pv-head proj p1">
+      <div class="no">02 / MOBILE</div>
+      <h1>Paw Puzzle</h1>
+      <div class="meta"><span class="k">UI/UX design</span><span>Chapters</span><span>Offers and store</span><span>Popups</span><span>HUD</span><span>Icons</span><span>Sprite sheets</span></div>
+      <p>A casual screw-puzzle game about restoring cozy rooms. Bright, playful and readable UI with clear reward and offer flows, and consistent buttons, popups and HUD.</p>
+    </div>
+    <div class="pv-imgs">
+        <figure><button class="zoom" type="button" data-cap="Paw Puzzle, title and overview"><img src="img/paw-hero.webp" alt="Paw Puzzle game UI/UX title and about-the-game panel" width="1200" height="702" loading="lazy"></button><figcaption>Title and overview</figcaption></figure>
+        <figure><button class="zoom" type="button" data-cap="Paw Puzzle, chapters"><img src="img/paw-chapters.webp" alt="Paw Puzzle chapter cards with animal room illustrations" width="1080" height="1430" loading="lazy"></button><figcaption>Chapters</figcaption></figure>
+        <figure><button class="zoom" type="button" data-cap="Paw Puzzle, offers and store"><img src="img/paw-store.webp" alt="Paw Puzzle store with rescue pass, VIP offer and starter bundle" width="1080" height="1260" loading="lazy"></button><figcaption>Offers and store</figcaption></figure>
+        <figure><button class="zoom" type="button" data-cap="Paw Puzzle, sprite sheets"><img src="img/paw-sprites.webp" alt="Paw Puzzle cat and panda sprite sheets" width="1080" height="800" loading="lazy"></button><figcaption>Sprite sheets</figcaption></figure>
+        <figure><button class="zoom" type="button" data-cap="Paw Puzzle, icons and buttons"><img src="img/paw-icons.webp" alt="Paw Puzzle icons and buttons" width="1080" height="941" loading="lazy"></button><figcaption>Icons and buttons</figcaption></figure>
+    </div>
+    <div class="pv-foot"><a class="back" href="#paw-puzzle">&larr; Back to main page</a></div>
+  </div>
+</section>
+
+<section class="pview" id="p-idle-burger-tycoon" data-title="Idle Burger Tycoon, game UI/UX by Muhammad Nauman" hidden>
+  <div class="wrap">
+    <a class="back" href="#idle-burger-tycoon">&larr; Back to main page</a>
+    <div class="pv-head proj p2">
+      <div class="no">03 / MOBILE</div>
+      <h1>Idle Burger Tycoon</h1>
+      <div class="meta"><span class="k">UI/UX design</span><span>Offers and store</span><span>VIP and premium packs</span><span>Icons</span><span>Buttons</span></div>
+      <p>A casual idle simulation where players build and manage their own burger factory. Store screens focus on clear packs, bold prices and one obvious button.</p>
+    </div>
+    <div class="pv-imgs">
+        <figure><button class="zoom" type="button" data-cap="Idle Burger Tycoon, title and overview"><img src="img/burger-hero.webp" alt="Idle Burger Tycoon title art and game description" width="1200" height="702" loading="lazy"></button><figcaption>Title and overview</figcaption></figure>
+        <figure><button class="zoom" type="button" data-cap="Idle Burger Tycoon, offers and store"><img src="img/burger-store.webp" alt="Idle Burger Tycoon store with cash packs, VIP and premium packs" width="1200" height="1144" loading="lazy"></button><figcaption>Offers and store</figcaption></figure>
+        <figure><button class="zoom" type="button" data-cap="Idle Burger Tycoon, icons and buttons"><img src="img/burger-icons.webp" alt="Idle Burger Tycoon cash icons, sound icons and buttons" width="1200" height="1016" loading="lazy"></button><figcaption>Icons and buttons</figcaption></figure>
+    </div>
+    <div class="pv-foot"><a class="back" href="#idle-burger-tycoon">&larr; Back to main page</a></div>
+  </div>
+</section>
+
+<section class="pview" id="p-tilesort" data-title="TileSort, game UI/UX by Muhammad Nauman" hidden>
+  <div class="wrap">
+    <a class="back" href="#tilesort">&larr; Back to main page</a>
+    <div class="pv-head proj p4">
+      <div class="no">04 / MOBILE</div>
+      <h1>TileSort</h1>
+      <div class="meta"><span class="k">UI/UX design</span><span>Main screens</span><span>Gameplay</span><span>Level complete</span><span>Out of moves</span><span>UI kit</span></div>
+      <p>A match puzzle game with vibrant, chunky tiles on a warm wood board. Every move matters as players match, pair, connect, push and sort tiles to clear each level.</p>
+    </div>
+    <div class="pv-imgs">
+        <figure><button class="zoom" type="button" data-cap="TileSort, title and overview"><img src="img/tile-hero.webp" alt="TileSort match puzzle game title and about panel" width="1200" height="702" loading="lazy"></button><figcaption>Title and overview</figcaption></figure>
+        <figure><button class="zoom" type="button" data-cap="TileSort, main screens"><img src="img/tile-main.webp" alt="TileSort home, settings and loading screens on three phones" width="1200" height="1207" loading="lazy"></button><figcaption>Main screens</figcaption></figure>
+        <figure><button class="zoom" type="button" data-cap="TileSort, gameplay and level complete"><img src="img/tile-gameplay.webp" alt="TileSort gameplay board and level complete screen with reward wheel" width="1200" height="1193" loading="lazy"></button><figcaption>Gameplay and level complete</figcaption></figure>
+        <figure><button class="zoom" type="button" data-cap="TileSort, out of moves"><img src="img/tile-moves.webp" alt="TileSort out of moves popup with add moves button" width="1200" height="1019" loading="lazy"></button><figcaption>Out of moves</figcaption></figure>
+        <figure><button class="zoom" type="button" data-cap="TileSort, UI kit"><img src="img/tile-kit.webp" alt="TileSort tiles, buttons, lock and arrow icons" width="1200" height="1006" loading="lazy"></button><figcaption>UI kit</figcaption></figure>
+    </div>
+    <div class="pv-foot"><a class="back" href="#tilesort">&larr; Back to main page</a></div>
+  </div>
+</section>
+
+<section class="pview" id="p-mech-robot-war" data-title="Mech Robot War, game UI/UX by Muhammad Nauman" hidden>
+  <div class="wrap">
+    <a class="back" href="#mech-robot-war">&larr; Back to main page</a>
+    <div class="pv-head proj p5">
+      <div class="no">05 / MOBILE</div>
+      <h1>Mech Robot War</h1>
+      <div class="meta"><span class="k">UI/UX design</span><span>Loading</span><span>Robot selection</span><span>Robot details</span><span>HUD</span><span>Results</span><span>Rewards</span></div>
+      <p>A 4v4 mech robot battle game. Players pick a robot, check its stats and special ability, fight in the arena, then see top robots, a victory screen with a coin multiplier and a collect reward.</p>
+    </div>
+    <div class="pv-imgs">
+        <figure><button class="zoom" type="button" data-cap="Mech Robot War, loading screen"><img src="img/mech-loading.webp" alt="Mech Robot War loading screen with three robots" width="1200" height="675" loading="lazy"></button><figcaption>Loading screen</figcaption></figure>
+        <figure><button class="zoom" type="button" data-cap="Mech Robot War, robot selection"><img src="img/mech-home.webp" alt="Mech Robot War home screen with robot pads, mode card and play button" width="1200" height="675" loading="lazy"></button><figcaption>Home and robot selection</figcaption></figure>
+        <figure><button class="zoom" type="button" data-cap="Mech Robot War, robot details"><img src="img/mech-select.webp" alt="Mech Robot War robot details with stats and select button" width="1200" height="675" loading="lazy"></button><figcaption>Robot details</figcaption></figure>
+        <figure><button class="zoom" type="button" data-cap="Mech Robot War, locked robot"><img src="img/mech-locked.webp" alt="Mech Robot War locked robot with buy button" width="1200" height="675" loading="lazy"></button><figcaption>Locked robot</figcaption></figure>
+        <figure><button class="zoom" type="button" data-cap="Mech Robot War, gameplay HUD"><img src="img/mech-gameplay.webp" alt="Mech Robot War gameplay with joystick, team scores and ability buttons" width="1200" height="675" loading="lazy"></button><figcaption>Gameplay HUD</figcaption></figure>
+        <figure><button class="zoom" type="button" data-cap="Mech Robot War, top robots in match"><img src="img/mech-top.webp" alt="Mech Robot War top three robots in the match with crowns" width="1200" height="675" loading="lazy"></button><figcaption>Top robots in match</figcaption></figure>
+        <figure><button class="zoom" type="button" data-cap="Mech Robot War, victory"><img src="img/mech-victory.webp" alt="Mech Robot War victory screen with stars and coin multiplier bar" width="1200" height="675" loading="lazy"></button><figcaption>Victory</figcaption></figure>
+        <figure><button class="zoom" type="button" data-cap="Mech Robot War, collect coins"><img src="img/mech-coins.webp" alt="Mech Robot War collect coins reward screen" width="1200" height="675" loading="lazy"></button><figcaption>Collect coins</figcaption></figure>
+    </div>
+    <div class="pv-foot"><a class="back" href="#mech-robot-war">&larr; Back to main page</a></div>
+  </div>
+</section>
+</main>
+<footer>Muhammad Nauman / Game UI/UX / Lahore</footer>
+
+<style>
+dialog.lb{border:0;border-radius:24px;background:#fff;color:var(--ink);padding:0;max-width:min(1100px,100% - 24px);max-height:calc(100% - 24px);width:100%}
+dialog.lb::backdrop{background:rgba(16,17,20,.8)}
+.lb-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 20px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff}
+.lb-bar span{font-weight:600;font-size:16px}
+.lb-bar button{min-height:44px;padding:0 22px;border-radius:999px;background:var(--ink);color:#fff;border:0;font:inherit;font-weight:600;cursor:pointer}
+.lb-body{overflow:auto;max-height:calc(100vh - 100px)}
+.lb-body img{width:100%;height:auto}
+</style>
+<dialog class="lb" id="lb" aria-label="Image viewer">
+  <div class="lb-bar"><span id="lb-cap"></span><button type="button" id="lb-close">Close</button></div>
+  <div class="lb-body"><img id="lb-img" src="" alt=""></div>
+</dialog>
+
+<script>
+(function(){
+  var dlg=document.getElementById('lb'),img=document.getElementById('lb-img'),cap=document.getElementById('lb-cap');
+  document.querySelectorAll('.zoom').forEach(function(b){
+    b.addEventListener('click',function(){
+      var i=b.querySelector('img');
+      img.src=i.getAttribute('src');img.alt=i.alt;cap.textContent=b.dataset.cap||'';
+      try{dlg.showModal();}catch(e){}
+    });
+  });
+  document.getElementById('lb-close').addEventListener('click',function(){dlg.close();});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();});
+
+  var home=document.getElementById('home'),views=[].slice.call(document.querySelectorAll('.pview')),homeTitle=document.title;
+  function route(){
+    var h=decodeURIComponent((location.hash||'').slice(1)),v=null;
+    views.forEach(function(x){if(x.id===h)v=x;});
+    views.forEach(function(x){x.hidden=(x!==v);});
+    home.hidden=!!v;
+    if(v){document.title=v.dataset.title;window.scrollTo(0,0);return;}
+    document.title=homeTitle;
+    var el=h&&document.getElementById(h);
+    setTimeout(function(){if(el){el.scrollIntoView();}else{window.scrollTo(0,0);}},0);
+  }
+  window.addEventListener('hashchange',route);
+  route();
+})();
+</script>
+</body>
+</html>

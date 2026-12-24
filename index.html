@@ -93,6 +93,14 @@ html.js .ptile.in:hover{transform:translateY(-8px);transition:transform .35s cub
 .ptile.proj#tilesort{background:#f3e9e2}
 .ptile.proj#mech-robot-war{background:#dce0f2}
 </style>
+<style>
+.cicons{display:flex;flex-wrap:wrap;gap:14px;margin-top:16px}
+.paper .cicon{display:inline-flex;align-items:center;gap:12px;padding:6px 20px 6px 6px;border:1.5px solid var(--line);border-radius:999px;color:var(--ink);font-weight:700;font-size:17px;text-decoration:none;transition:border-color .2s,transform .2s}
+.paper .cicon:hover{border-color:var(--violet);transform:translateY(-2px)}
+.cicon .ic{display:grid;place-items:center;width:56px;height:56px;border-radius:18px;background:var(--violet);color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.cicon svg{width:32px;height:32px}
+@media print{.paper .cicon{font-size:11pt}.cicons{margin-top:8px}.cicon .ic{width:40px;height:40px;border-radius:12px}.cicon svg{width:24px;height:24px}}
+</style>
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -386,8 +394,10 @@ footer{padding:32px 0 48px;text-align:center;color:var(--muted);font-size:14px}
         <h1>Muhammad Nauman</h1>
         <p class="role">Senior UI/UX Designer | Game Artist</p>
         <p class="cline">Lahore, Pakistan | muhammad.nauman711@gmail.com | +92 308 7037339</p>
-        <p class="cline">LinkedIn: <a href="https://linkedin.com/in/muhammad-nauman-25a31a181/">https://linkedin.com/in/muhammad-nauman-25a31a181/</a></p>
-        <p class="cline">Portfolio: <a href="https://muhammadnauman666.github.io/portfolio/">https://muhammadnauman666.github.io/portfolio/</a></p>
+        <div class="cicons">
+          <a class="cicon" href="https://linkedin.com/in/muhammad-nauman-25a31a181/" aria-label="LinkedIn profile"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></span><span>LinkedIn</span></a>
+          <a class="cicon" href="https://muhammadnauman666.github.io/portfolio/" aria-label="Portfolio website"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.4 4 5.6 4 9s-1.4 6.6-4 9c-2.6-2.4-4-5.6-4-9s1.4-6.6 4-9z"/></svg></span><span>Portfolio</span></a>
+        </div>
       </header>
       <h2>Summary</h2>
       <p>Senior UI/UX designer and 2D/3D game artist with nine years of experience in game and digital design and strong Unity skills. Designs optimized, visually engaging UI and assets for mobile, PC and animated games and implements them in Unity. Works closely with developers and artists to keep gameplay, usability and art direction aligned.</p>

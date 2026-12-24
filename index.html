@@ -51,6 +51,53 @@ html.js .ptile.in:hover{transform:translateY(-8px);transition:transform .35s cub
 .nav.scrolled .bar{box-shadow:0 10px 30px -14px rgba(16,17,20,.35)}
 @media (prefers-reduced-motion:reduce){html.js .reveal{opacity:1!important;transform:none!important}.hero h1 em{animation:none!important;color:var(--violet);background:none;-webkit-text-fill-color:currentColor}.progress{display:none}}
 </style>
+<style>
+.docbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}
+.docact{display:flex;flex-wrap:wrap;gap:10px}
+.docact .btn{min-height:48px;padding:0 22px;font:inherit;font-weight:600;cursor:pointer;background:transparent;color:var(--ink)}
+.docact .btn.main{background:var(--violet);color:#fff}
+.paper{background:#fff;border:1px solid var(--line);border-radius:36px;padding:clamp(24px,5vw,64px);width:min(900px,100%);margin-inline:auto;font-size:16px;line-height:1.6}
+.paper p{margin:0 0 12px}
+.doc-head{padding-bottom:18px;margin-bottom:6px;border-bottom:2px solid var(--violet)}
+.doc-head h1{font-size:clamp(38px,6vw,60px);font-weight:800}
+.doc-head .role{font-family:var(--display);font-weight:700;font-size:clamp(18px,2.4vw,24px);color:var(--violet);margin:8px 0 12px}
+.doc-head .cline{margin:0 0 4px;font-size:15px;color:var(--muted);overflow-wrap:anywhere}
+.paper h2{font-size:15px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--violet);margin:28px 0 10px;font-family:var(--body)}
+.paper .entry{margin-bottom:18px;break-inside:avoid}
+.paper h3{font-size:18px;font-weight:700;letter-spacing:-.01em;line-height:1.3}
+.paper .date{margin:2px 0 6px;font-size:14px;font-weight:600;color:var(--muted)}
+.paper ul{margin:0;padding-left:20px}
+.paper li{margin-bottom:4px}
+.paper a{color:var(--violet);text-decoration:none;overflow-wrap:anywhere}
+.letter-grid{display:grid;grid-template-columns:320px 1fr;gap:24px;align-items:start}
+.lform{position:sticky;top:96px;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:24px;display:grid;gap:14px}
+.lform h2{font-size:24px;font-weight:800}
+.lform p{margin:0;color:var(--muted);font-size:15px}
+.lform label{display:grid;gap:6px;font-weight:600;font-size:14px}
+.lform input,.lform select{min-height:48px;padding:0 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);font:inherit;font-weight:400;color:var(--ink)}
+.lform input:focus,.lform select:focus{outline:3px solid var(--violet);outline-offset:1px}
+.letter{margin:0;width:100%}
+.letter .from{margin-bottom:22px}
+@media (max-width:900px){.letter-grid{grid-template-columns:1fr}.lform{position:static}}
+@page{size:A4;margin:14mm}
+@media print{
+  html.js .reveal{opacity:1!important;transform:none!important}
+  body{background:#fff!important}
+  .nav,.progress,.docbar,.lform,footer,dialog{display:none!important}
+  .pview{padding:0!important}
+  .wrap{width:100%!important}
+  .paper{border:0!important;border-radius:0!important;padding:0!important;width:100%!important;font-size:10.5pt;line-height:1.45}
+  .paper h2{margin:16px 0 6px;font-size:10pt}
+  .paper h3{font-size:11.5pt}
+  .doc-head h1{font-size:26pt}
+  .doc-head .role{font-size:13pt;margin:4px 0 8px}
+  .doc-head .cline{font-size:9.5pt}
+  .paper .date{font-size:9.5pt}
+  .paper .entry{margin-bottom:10px}
+  .letter{font-size:11pt}
+  .letter .from{margin-bottom:16px}
+}
+</style>
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -68,7 +115,7 @@ html.js .ptile.in:hover{transform:translateY(-8px);transition:transform .35s cub
 </style>
 <div class="nav"><div class="wrap"><div class="bar">
   <a class="logo" href="#top">Nauman.</a>
-  <nav class="links" aria-label="Sections"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a class="hire" href="#contact">Hire me</a></nav>
+  <nav class="links" aria-label="Sections"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#documents">CV</a><a class="hire" href="#contact">Hire me</a></nav>
 </div></div></div>
 
 <style>
@@ -92,7 +139,7 @@ html.js .ptile.in:hover{transform:translateY(-8px);transition:transform .35s cub
     <div class="pill">Open to game UI/UX roles / Lahore, Pakistan</div>
     <h1>I design mobile games players <em>understand</em> at a glance.</h1>
     <p class="sub">Muhammad Nauman, senior UI/UX designer and 2D/3D game artist. Menus, stores, icons and HUDs for mobile games, built in Unity so they work the way they were drawn.</p>
-    <div class="cta"><a class="btn main" href="#work">See my games</a><a class="btn" href="https://behance.net/muhammadnauman66">Behance</a></div>
+    <div class="cta"><a class="btn main" href="#work">See my games</a><a class="btn" href="https://behance.net/muhammadnauman66">Behance</a><a class="btn" href="#cv">View CV</a></div>
     <p class="facts"><b>9</b> years<span>/</span><b>5</b> studios and agencies<span>/</span><b>5</b> mobile games shown below</p>
   </div>
 </section>
@@ -201,6 +248,36 @@ html.js .ptile.in:hover{transform:translateY(-8px);transition:transform .35s cub
       <div class="sk reveal"><h3>Design</h3><ul><li>Game UI/UX design</li><li>Game design</li><li>Wireframes, mockups and prototypes</li><li>Color theory and visual style</li></ul></div>
       <div class="sk reveal"><h3>Tools</h3><ul><li>Unity (Canvas, Animator)</li><li>Figma</li><li>Adobe Photoshop</li><li>Adobe Illustrator</li></ul></div>
       <div class="sk reveal"><h3>Assets</h3><ul><li>2D game assets</li><li>3D game assets</li><li>Icons and buttons</li><li>Sprite sheets</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.docs{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:28px}
+.dcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px;display:flex;flex-direction:column;gap:12px}
+.dcard .tag{align-self:flex-start;padding:4px 12px;border-radius:999px;background:var(--lime);font-size:12px;font-weight:600}
+.dcard h3{font-size:clamp(28px,3.4vw,40px);font-weight:800}
+.dcard p{margin:0;color:var(--muted);max-width:44ch}
+.dcard .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:14px}
+@media (max-width:860px){.docs{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="documents">
+  <div class="wrap">
+    <div class="eyebrow reveal">CV and cover letter</div>
+    <h2 class="big reveal">Read it, print it, send it.</h2>
+    <div class="docs">
+      <div class="dcard reveal">
+        <span class="tag">PDF, ATS friendly</span>
+        <h3>My CV</h3>
+        <p>One clean column with standard headings. Open it here or download the PDF to attach to an application.</p>
+        <div class="row"><a class="btn main" href="#cv">View CV</a><a class="btn" href="Muhammad-Nauman-CV.pdf" download>Download PDF</a></div>
+      </div>
+      <div class="dcard reveal">
+        <span class="tag">Generic, editable</span>
+        <h3>Cover letter</h3>
+        <p>A ready letter for game or product roles. Type the company and role, then print it or save it as a PDF.</p>
+        <div class="row"><a class="btn main" href="#cover-letter">Open cover letter</a></div>
+      </div>
     </div>
   </div>
 </section>
@@ -332,6 +409,80 @@ footer{padding:32px 0 48px;text-align:center;color:var(--muted);font-size:14px}
     <div class="pv-foot"><a class="back reveal" href="#mech-robot-war">&larr; Back to main page</a></div>
   </div>
 </section>
+
+<section class="pview" id="cv" data-title="Muhammad Nauman, CV" hidden>
+  <div class="wrap">
+    <div class="docbar">
+      <a class="back reveal" href="#documents">&larr; Back to main page</a>
+      <div class="docact"><a class="btn main" href="Muhammad-Nauman-CV.pdf" download>Download PDF</a><button class="btn" type="button" data-print>Print</button></div>
+    </div>
+    <article class="paper cv reveal">
+      <header class="doc-head">
+        <h1>Muhammad Nauman</h1>
+        <p class="role">Senior UI/UX Designer | Game Artist</p>
+        <p class="cline">Lahore, Pakistan | muhammad.nauman711@gmail.com | +92 308 7037339</p>
+        <p class="cline">Behance: <a href="https://behance.net/muhammadnauman66">https://behance.net/muhammadnauman66</a> | LinkedIn: <a href="https://linkedin.com/in/muhammad-nauman-25a31a181/">https://linkedin.com/in/muhammad-nauman-25a31a181/</a></p>
+        <p class="cline">Portfolio: <a href="https://muhammadnauman666.github.io/portfolio/">https://muhammadnauman666.github.io/portfolio/</a></p>
+      </header>
+      <h2>Summary</h2>
+      <p>Senior UI/UX designer and 2D/3D game artist with nine years of experience in game and digital design and strong Unity skills. Designs optimized, visually engaging UI and assets for mobile, PC and animated games and implements them in Unity. Works closely with developers and artists to keep gameplay, usability and art direction aligned.</p>
+      <h2>Skills</h2>
+      <p>Game UI/UX design, UI design, UX design, game design, Unity (Canvas, Animator), 2D and 3D game assets, Figma, Adobe Photoshop, Adobe Illustrator, wireframes, mockups and prototypes, color theory, visual style, mobile games</p>
+      <h2>Work Experience</h2>
+      <div class="entry"><h3>Senior UI/UX Designer and 2D Game Artist, Arcadian Lab, Lahore</h3><p class="date">03/2023 – Present</p>
+        <ul><li>Collaborate with designers, developers and artists so the UI/UX matches the overall project vision.</li><li>Build wireframes, mockups and prototypes to communicate design concepts.</li><li>Keep visual style consistent with the art direction across projects.</li><li>Bring current industry trends and best practices into the team’s work.</li></ul></div>
+      <div class="entry"><h3>UI/UX Artist, Raven Games, Lahore</h3><p class="date">08/2020 – 02/2023</p>
+        <ul><li>Mentored junior UI artists and supported their skill development.</li><li>Kept visual style consistent across projects and aligned with the art direction.</li><li>Improved post-production workflow efficiency by 100% by developing a new archiving system.</li><li>Worked closely with developers to ensure technical feasibility and a strong user experience.</li></ul></div>
+      <div class="entry"><h3>Senior Game Designer, Evolutionary Studios, Lahore</h3><p class="date">02/2020 – 07/2020</p>
+        <ul><li>Designed and implemented UI and UX elements that matched the game’s artistic vision.</li><li>Worked with the development team to integrate dynamic lighting and shading effects that added visual depth and immersion.</li><li>Led concept art for new game features, improving visual appeal and narrative cohesion.</li></ul></div>
+      <div class="entry"><h3>UX Designer and 3D Artist, Xertz Game Studio, Lahore</h3><p class="date">08/2018 – 01/2020</p>
+        <ul><li>Created intuitive UI/UX designs and managed game flow mechanics to improve the player experience.</li><li>Used color theory to build a unified visual style that suited the game’s audience.</li><li>Developed 3D environments with realistic lighting to raise visual realism.</li></ul></div>
+      <div class="entry"><h3>Graphic Designer, Loadedbits, Lahore</h3><p class="date">08/2017 – 08/2018</p>
+        <ul><li>Produced banners, posters and digital assets in Adobe Photoshop and Illustrator.</li><li>Worked with marketing and product teams to keep visuals on brand.</li></ul></div>
+      <h2>Education</h2>
+      <div class="entry"><h3>Bachelor of Computer Sciences, University of Sargodha, Lahore, Pakistan</h3><p class="date">2013 – 2017</p></div>
+      <h2>Languages</h2>
+      <p>English (Professional)</p>
+    </article>
+  </div>
+</section>
+
+<section class="pview" id="cover-letter" data-title="Muhammad Nauman, cover letter" hidden>
+  <div class="wrap">
+    <div class="docbar">
+      <a class="back reveal" href="#documents">&larr; Back to main page</a>
+      <div class="docact"><button class="btn main" type="button" data-print>Print or save as PDF</button></div>
+    </div>
+    <div class="letter-grid">
+      <form class="lform reveal" onsubmit="return false">
+        <h2>Fill in the letter</h2>
+        <p>Type below and the letter updates. Then choose Print or save as PDF.</p>
+        <label>Company name<input id="f-company" type="text" placeholder="Company name" autocomplete="off"></label>
+        <label>Role you are applying for<input id="f-role" type="text" placeholder="Game UI/UX Designer" autocomplete="off"></label>
+        <label>Hiring manager<input id="f-manager" type="text" placeholder="Hiring Manager" autocomplete="off"></label>
+        <label>Letter version
+          <select id="f-type"><option value="game">Game UI/UX role</option><option value="product">Product UI/UX role</option></select>
+        </label>
+      </form>
+      <article class="paper letter reveal" id="letter">
+        <p class="from"><strong>Muhammad Nauman</strong><br>Lahore, Pakistan<br>muhammad.nauman711@gmail.com | +92 308 7037339</p>
+        <p>Dear <span data-bind="manager" data-fallback="Hiring Manager">Hiring Manager</span>,</p>
+        <p>I am applying for the <span data-bind="role" data-fallback="[Role]">[Role]</span> position at <span data-bind="company" data-fallback="[Company name]">[Company name]</span>. I am a senior UI/UX designer and 2D/3D game artist with nine years of experience in game and digital design, and I design interfaces that players and users understand at a glance.</p>
+        <div data-variant="game">
+          <p>At Arcadian Lab I work with designers, developers and artists so the UI/UX matches the project vision, and I build wireframes, mockups and prototypes to communicate design concepts. My portfolio shows the menus, stores, popups, icons and HUDs I designed for five mobile games: Moto Master, Paw Puzzle, Idle Burger Tycoon, TileSort and Mech Robot War.</p>
+          <p>I implement my designs in Unity with Canvas and Animator, so the screens work the way they were drawn. At Raven Games I worked closely with developers to keep designs technically feasible, mentored junior UI artists and improved post-production workflow efficiency by 100% with a new archiving system.</p>
+        </div>
+        <div data-variant="product" hidden>
+          <p>At Arcadian Lab I work with designers, developers and artists so the UI/UX matches the overall project vision, and I build wireframes, mockups and prototypes in tools such as Figma to communicate design ideas early. My portfolio shows the store, menu and reward screens I designed for five mobile products: Moto Master, Paw Puzzle, Idle Burger Tycoon, TileSort and Mech Robot War.</p>
+          <p>I keep visual style consistent across screens and work closely with developers to make sure designs are technically feasible and give a strong user experience. At Raven Games I also mentored junior designers and improved post-production workflow efficiency by 100% with a new archiving system.</p>
+        </div>
+        <p>You can see my work at https://muhammadnauman666.github.io/portfolio/ and my profile at https://linkedin.com/in/muhammad-nauman-25a31a181/. I would welcome the chance to bring this experience to <span data-bind="company" data-fallback="[Company name]">[Company name]</span> and to talk about how I can help your team.</p>
+        <p>Thank you for your time and consideration.</p>
+        <p>Sincerely,<br><strong>Muhammad Nauman</strong></p>
+      </article>
+    </div>
+  </div>
+</section>
 </main>
 <footer>Muhammad Nauman / Game UI/UX / Lahore</footer>
 
@@ -368,7 +519,7 @@ dialog.lb::backdrop{background:rgba(16,17,20,.8)}
     views.forEach(function(x){if(x.id===h)v=x;});
     views.forEach(function(x){x.hidden=(x!==v);});
     home.hidden=!!v;
-    if(v){document.title=v.dataset.title;window.scrollTo(0,0);return;}
+    if(v){document.title=v.dataset.title;window.scrollTo(0,0);setTimeout(function(){window.scrollTo(0,0);},60);return;}
     document.title=homeTitle;
     var el=h&&document.getElementById(h);
     setTimeout(function(){if(el){el.scrollIntoView();}else{window.scrollTo(0,0);}},0);
@@ -410,6 +561,23 @@ dialog.lb::backdrop{background:rgba(16,17,20,.8)}
       requestAnimationFrame(step);
     });
   }
+})();
+</script>
+<script>
+(function(){
+  document.querySelectorAll('[data-print]').forEach(function(b){b.addEventListener('click',function(){window.print();});});
+  var ids={company:'f-company',role:'f-role',manager:'f-manager'};
+  function fill(){
+    Object.keys(ids).forEach(function(k){
+      var v=(document.getElementById(ids[k]).value||'').trim();
+      document.querySelectorAll('[data-bind="'+k+'"]').forEach(function(el){el.textContent=v||el.getAttribute('data-fallback');});
+    });
+    var t=document.getElementById('f-type').value;
+    document.querySelectorAll('[data-variant]').forEach(function(el){el.hidden=(el.getAttribute('data-variant')!==t);});
+  }
+  Object.keys(ids).forEach(function(k){document.getElementById(ids[k]).addEventListener('input',fill);});
+  document.getElementById('f-type').addEventListener('change',fill);
+  fill();
 })();
 </script>
 </body>

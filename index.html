@@ -69,16 +69,6 @@ html.js .ptile.in:hover{transform:translateY(-8px);transition:transform .35s cub
 .paper ul{margin:0;padding-left:20px}
 .paper li{margin-bottom:4px}
 .paper a{color:var(--violet);text-decoration:none;overflow-wrap:anywhere}
-.letter-grid{display:grid;grid-template-columns:320px 1fr;gap:24px;align-items:start}
-.lform{position:sticky;top:96px;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:24px;display:grid;gap:14px}
-.lform h2{font-size:24px;font-weight:800}
-.lform p{margin:0;color:var(--muted);font-size:15px}
-.lform label{display:grid;gap:6px;font-weight:600;font-size:14px}
-.lform input,.lform select{min-height:48px;padding:0 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);font:inherit;font-weight:400;color:var(--ink)}
-.lform input:focus,.lform select:focus{outline:3px solid var(--violet);outline-offset:1px}
-.letter{margin:0;width:100%}
-.letter .from{margin-bottom:22px}
-@media (max-width:900px){.letter-grid{grid-template-columns:1fr}.lform{position:static}}
 @page{size:A4;margin:14mm}
 @media print{
   html.js .reveal{opacity:1!important;transform:none!important}
@@ -94,8 +84,6 @@ html.js .ptile.in:hover{transform:translateY(-8px);transition:transform .35s cub
   .doc-head .cline{font-size:9.5pt}
   .paper .date{font-size:9.5pt}
   .paper .entry{margin-bottom:10px}
-  .letter{font-size:11pt}
-  .letter .from{margin-bottom:16px}
 }
 </style>
 </head>
@@ -253,7 +241,7 @@ html.js .ptile.in:hover{transform:translateY(-8px);transition:transform .35s cub
 </section>
 
 <style>
-.docs{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:28px}
+.docs{display:grid;grid-template-columns:1fr;gap:18px;margin-top:28px}
 .dcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px;display:flex;flex-direction:column;gap:12px}
 .dcard .tag{align-self:flex-start;padding:4px 12px;border-radius:999px;background:var(--lime);font-size:12px;font-weight:600}
 .dcard h3{font-size:clamp(28px,3.4vw,40px);font-weight:800}
@@ -263,20 +251,13 @@ html.js .ptile.in:hover{transform:translateY(-8px);transition:transform .35s cub
 </style>
 <section class="sec" id="documents">
   <div class="wrap">
-    <div class="eyebrow reveal">CV and cover letter</div>
-    <h2 class="big reveal">Read it, print it, send it.</h2>
+    <div class="eyebrow reveal">CV</div>
+    <h2 class="big reveal">Read it or download it.</h2>
     <div class="docs">
       <div class="dcard reveal">
-        <span class="tag">PDF, ATS friendly</span>
         <h3>My CV</h3>
-        <p>One clean column with standard headings. Open it here or download the PDF to attach to an application.</p>
+        <p>Open my CV here or download the PDF to attach to an application.</p>
         <div class="row"><a class="btn main" href="#cv">View CV</a><a class="btn" href="Muhammad-Nauman-CV.pdf" download>Download PDF</a></div>
-      </div>
-      <div class="dcard reveal">
-        <span class="tag">Generic, editable</span>
-        <h3>Cover letter</h3>
-        <p>A ready letter for game or product roles. Type the company and role, then print it or save it as a PDF.</p>
-        <div class="row"><a class="btn main" href="#cover-letter">Open cover letter</a></div>
       </div>
     </div>
   </div>
@@ -447,42 +428,6 @@ footer{padding:32px 0 48px;text-align:center;color:var(--muted);font-size:14px}
   </div>
 </section>
 
-<section class="pview" id="cover-letter" data-title="Muhammad Nauman, cover letter" hidden>
-  <div class="wrap">
-    <div class="docbar">
-      <a class="back reveal" href="#documents">&larr; Back to main page</a>
-      <div class="docact"><button class="btn main" type="button" data-print>Print or save as PDF</button></div>
-    </div>
-    <div class="letter-grid">
-      <form class="lform reveal" onsubmit="return false">
-        <h2>Fill in the letter</h2>
-        <p>Type below and the letter updates. Then choose Print or save as PDF.</p>
-        <label>Company name<input id="f-company" type="text" placeholder="Company name" autocomplete="off"></label>
-        <label>Role you are applying for<input id="f-role" type="text" placeholder="Game UI/UX Designer" autocomplete="off"></label>
-        <label>Hiring manager<input id="f-manager" type="text" placeholder="Hiring Manager" autocomplete="off"></label>
-        <label>Letter version
-          <select id="f-type"><option value="game">Game UI/UX role</option><option value="product">Product UI/UX role</option></select>
-        </label>
-      </form>
-      <article class="paper letter reveal" id="letter">
-        <p class="from"><strong>Muhammad Nauman</strong><br>Lahore, Pakistan<br>muhammad.nauman711@gmail.com | +92 308 7037339</p>
-        <p>Dear <span data-bind="manager" data-fallback="Hiring Manager">Hiring Manager</span>,</p>
-        <p>I am applying for the <span data-bind="role" data-fallback="[Role]">[Role]</span> position at <span data-bind="company" data-fallback="[Company name]">[Company name]</span>. I am a senior UI/UX designer and 2D/3D game artist with nine years of experience in game and digital design, and I design interfaces that players and users understand at a glance.</p>
-        <div data-variant="game">
-          <p>At Arcadian Lab I work with designers, developers and artists so the UI/UX matches the project vision, and I build wireframes, mockups and prototypes to communicate design concepts. My portfolio shows the menus, stores, popups, icons and HUDs I designed for five mobile games: Moto Master, Paw Puzzle, Idle Burger Tycoon, TileSort and Mech Robot War.</p>
-          <p>I implement my designs in Unity with Canvas and Animator, so the screens work the way they were drawn. At Raven Games I worked closely with developers to keep designs technically feasible, mentored junior UI artists and improved post-production workflow efficiency by 100% with a new archiving system.</p>
-        </div>
-        <div data-variant="product" hidden>
-          <p>At Arcadian Lab I work with designers, developers and artists so the UI/UX matches the overall project vision, and I build wireframes, mockups and prototypes in tools such as Figma to communicate design ideas early. My portfolio shows the store, menu and reward screens I designed for five mobile products: Moto Master, Paw Puzzle, Idle Burger Tycoon, TileSort and Mech Robot War.</p>
-          <p>I keep visual style consistent across screens and work closely with developers to make sure designs are technically feasible and give a strong user experience. At Raven Games I also mentored junior designers and improved post-production workflow efficiency by 100% with a new archiving system.</p>
-        </div>
-        <p>You can see my work at https://muhammadnauman666.github.io/portfolio/ and my profile at https://linkedin.com/in/muhammad-nauman-25a31a181/. I would welcome the chance to bring this experience to <span data-bind="company" data-fallback="[Company name]">[Company name]</span> and to talk about how I can help your team.</p>
-        <p>Thank you for your time and consideration.</p>
-        <p>Sincerely,<br><strong>Muhammad Nauman</strong></p>
-      </article>
-    </div>
-  </div>
-</section>
 </main>
 <footer>Muhammad Nauman / Game UI/UX / Lahore</footer>
 
@@ -566,18 +511,6 @@ dialog.lb::backdrop{background:rgba(16,17,20,.8)}
 <script>
 (function(){
   document.querySelectorAll('[data-print]').forEach(function(b){b.addEventListener('click',function(){window.print();});});
-  var ids={company:'f-company',role:'f-role',manager:'f-manager'};
-  function fill(){
-    Object.keys(ids).forEach(function(k){
-      var v=(document.getElementById(ids[k]).value||'').trim();
-      document.querySelectorAll('[data-bind="'+k+'"]').forEach(function(el){el.textContent=v||el.getAttribute('data-fallback');});
-    });
-    var t=document.getElementById('f-type').value;
-    document.querySelectorAll('[data-variant]').forEach(function(el){el.hidden=(el.getAttribute('data-variant')!==t);});
-  }
-  Object.keys(ids).forEach(function(k){document.getElementById(ids[k]).addEventListener('input',fill);});
-  document.getElementById('f-type').addEventListener('change',fill);
-  fill();
 })();
 </script>
 </body>

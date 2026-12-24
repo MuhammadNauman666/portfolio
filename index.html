@@ -159,6 +159,20 @@ html.js .ptile.in:hover{transform:translateY(-8px);transition:transform .35s cub
   .paper h2{margin:22px 0 8px}
 }
 </style>
+<style>
+.spstage{--s:4;background:radial-gradient(120% 90% at 50% 0%,#3f82df,#2c62bd);padding:28px 16px 24px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.spstage .sp-title{width:min(420px,70%);height:auto}
+.sp-row{display:flex;justify-content:center;align-items:flex-end;gap:calc(var(--s)*14px);margin:6px 0}
+.sp-spr{background-repeat:no-repeat;image-rendering:auto;filter:drop-shadow(0 8px 10px rgba(0,20,70,.35))}
+.sp-cat{width:calc(49px*var(--s));height:calc(66px*var(--s));background-image:url(img/sprite-cat.webp);background-size:calc(49px*48*var(--s)) 100%;animation:spcat 4s steps(48) infinite}
+.sp-panda{width:calc(63px*var(--s));height:calc(75px*var(--s));background-image:url(img/sprite-panda.webp);background-size:calc(63px*40*var(--s)) 100%;animation:sppanda 4s steps(40) infinite}
+@keyframes spcat{to{background-position-x:calc(-49px*48*var(--s))}}
+@keyframes sppanda{to{background-position-x:calc(-63px*40*var(--s))}}
+.spstage .sp-jars{-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent),linear-gradient(transparent,#000 15%,#000 85%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent),linear-gradient(transparent,#000 15%,#000 85%,transparent);mask-composite:intersect;width:min(520px,86%);height:auto;margin-top:6px}
+@media(max-width:600px){.spstage{--s:2.4}}
+@media(prefers-reduced-motion:reduce){.sp-cat,.sp-panda{animation:none}}
+@media print{.sp-cat,.sp-panda{animation:none}}
+</style>
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -373,7 +387,14 @@ footer{padding:32px 0 48px;text-align:center;color:var(--muted);font-size:14px}
         <figure class="reveal"><button class="zoom" type="button" data-cap="Paw Puzzle, title and overview"><img src="img/paw-hero.webp" alt="Paw Puzzle game UI/UX title and about-the-game panel" width="1200" height="702" loading="lazy"></button><figcaption>Title and overview</figcaption></figure>
         <figure class="reveal"><button class="zoom" type="button" data-cap="Paw Puzzle, chapters"><img src="img/paw-chapters.webp" alt="Paw Puzzle chapter cards with animal room illustrations" width="1080" height="1430" loading="lazy"></button><figcaption>Chapters</figcaption></figure>
         <figure class="reveal"><button class="zoom" type="button" data-cap="Paw Puzzle, offers and store"><img src="img/paw-store.webp" alt="Paw Puzzle store with rescue pass, VIP offer and starter bundle" width="1080" height="1260" loading="lazy"></button><figcaption>Offers and store</figcaption></figure>
-        <figure class="reveal"><button class="zoom" type="button" data-cap="Paw Puzzle, sprite sheets"><img src="img/paw-sprites.webp" alt="Paw Puzzle cat and panda sprite sheets" width="1080" height="800" loading="lazy"></button><figcaption>Sprite sheets</figcaption></figure>
+        <figure class="reveal spstage" aria-label="Animated Paw Puzzle sprite sheets: cat and panda">
+          <img class="sp-title" src="img/sprite-title.webp" alt="Sprites sheets" width="570" height="110">
+          <div class="sp-row">
+            <div class="sp-spr sp-cat" role="img" aria-label="Animated cat sprite"></div>
+            <div class="sp-spr sp-panda" role="img" aria-label="Animated panda sprite"></div>
+          </div>
+          <img class="sp-jars" src="img/sprite-jars.webp" alt="Jar icons" width="650" height="120" loading="lazy">
+        </figure>
         <figure class="reveal"><button class="zoom" type="button" data-cap="Paw Puzzle, icons and buttons"><img src="img/paw-icons.webp" alt="Paw Puzzle icons and buttons" width="1080" height="941" loading="lazy"></button><figcaption>Icons and buttons</figcaption></figure>
     </div>
     <div class="pv-foot"><a class="back reveal" href="#paw-puzzle">&larr; Back to main page</a></div>

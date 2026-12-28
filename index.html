@@ -163,6 +163,11 @@ html.js .ptile.in:hover{transform:translateY(-8px);transition:transform .35s cub
 .pv-imgs .catanim{background:radial-gradient(120% 90% at 50% 0%,#3f82df,#2c62bd);display:flex;justify-content:center;padding:28px 16px;line-height:0}
 .pv-imgs .catanim img{width:min(300px,70%);height:auto;filter:drop-shadow(0 10px 14px rgba(0,20,70,.35))}
 </style>
+<style>
+.hero .wrap{position:relative}
+.hero-cat{position:absolute;right:5%;top:10px;width:clamp(140px,11vw,230px);height:auto;pointer-events:none;filter:drop-shadow(0 14px 18px rgba(40,30,90,.22));animation:rise 1s .3s cubic-bezier(.2,.7,.2,1) both}
+@media(max-width:1100px){.hero-cat{display:none}}
+</style>
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -202,6 +207,7 @@ html.js .ptile.in:hover{transform:translateY(-8px);transition:transform .35s cub
 <section class="hero">
   <div class="wrap">
     <div class="pill">Open to game UI/UX roles / Lahore, Pakistan</div>
+    <img class="hero-cat" src="img/paw-cat-anim.webp" alt="" aria-hidden="true" width="240" height="307">
     <h1>I design mobile games players <em>understand</em> at a glance.</h1>
     <p class="sub">Muhammad Nauman, senior UI/UX designer and 2D/3D game artist. Menus, stores, icons and HUDs for mobile games, built in Unity so they work the way they were drawn.</p>
     <div class="cta"><a class="btn main" href="#work">See my games</a><a class="btn" href="https://behance.net/muhammadnauman66">Behance</a><a class="btn" href="#cv">View CV</a></div>

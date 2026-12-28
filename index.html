@@ -209,6 +209,7 @@ html.js .ptile.in:hover{transform:translateY(-8px);transition:transform .35s cub
 document.addEventListener('click',function(e){var g=e.target.closest&&e.target.closest('.gp');if(g){e.preventDefault();e.stopPropagation();window.open(g.dataset.href,'_blank','noopener')}},true);
 document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('gp')){e.preventDefault();e.stopPropagation();window.open(e.target.dataset.href,'_blank','noopener')}},true);
 </script>
+<style>@media(min-width:1101px){.hero h1{max-width:calc(100% - clamp(140px,11vw,230px) - 5% - 32px)!important}}</style>
 </head>
 <body>
 <div class="progress" id="progress"></div>

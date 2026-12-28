@@ -168,6 +168,36 @@ html.js .ptile.in:hover{transform:translateY(-8px);transition:transform .35s cub
 .hero-cat{position:absolute;right:5%;top:10px;width:clamp(140px,11vw,230px);height:auto;pointer-events:none;filter:drop-shadow(0 14px 18px rgba(40,30,90,.22));animation:rise 1s .3s cubic-bezier(.2,.7,.2,1) both}
 @media(max-width:1100px){.hero-cat{display:none}}
 </style>
+<style>
+.playbtn{display:inline-flex;align-items:center;gap:10px;margin-top:20px;padding:12px 22px;border-radius:999px;background:#111;color:#fff;font-weight:700;font-size:15px;text-decoration:none;transition:transform .25s,background .25s}
+.playbtn:hover{transform:translateY(-2px);background:#000}
+.playbtn[hidden]{display:none}
+.hero{overflow:hidden;position:relative}
+.fx{position:absolute;inset:0;pointer-events:none;z-index:0}
+.hero .wrap>*:not(.fx):not(.hero-cat){position:relative;z-index:1}
+.fi{position:absolute;width:var(--w,48px);height:auto;filter:drop-shadow(0 8px 8px rgba(30,20,80,.22));animation:fbob var(--t,6s) ease-in-out var(--dl,0s) infinite,fspin var(--t2,14s) linear infinite;opacity:.95}
+.fi.i1{--w:54px;--t:5.5s;--dl:-1s;--t2:11s}
+.fi.i2{--w:50px;--t:6.5s;--dl:-3s;--t2:18s}
+.fi.i3{--w:46px;--t:5s;--dl:-2s;--t2:16s}
+.fi.i4{--w:44px;--t:7s;--dl:-4s;--t2:12s}
+.fi.i5{--w:58px;--t:6s;--dl:-1.5s;--t2:20s}
+.fi.i6{--w:44px;--t:4.8s;--dl:-2.5s;--t2:15s}
+.fi.i7{--w:52px;--t:6.8s;--dl:-5s;--t2:17s}
+.fi.i8{--w:46px;--t:7.5s;--dl:-.5s;--t2:9s}
+.fi.i1,.fi.i2,.fi.i3,.fi.i6,.fi.i7{display:none}
+.fi.i5{right:8%;top:600px}.fi.i8{right:26%;top:640px}.fi.i4{left:68%;top:680px}
+@media(min-width:1400px){
+ .fi.i1,.fi.i2,.fi.i3,.fi.i6,.fi.i7{display:block}
+ .fi.i1{left:-6%;top:250px}.fi.i6{left:-7%;top:540px}.fi.i7{right:-5%;top:110px}.fi.i3{right:-6%;top:420px}.fi.i2{right:-7%;top:560px}
+}
+@keyframes fbob{0%,100%{translate:0 0}50%{translate:0 -22px}}
+@keyframes fspin{0%{rotate:-10deg}50%{rotate:12deg}100%{rotate:-10deg}}
+.fi.i8{animation:fbob var(--t) ease-in-out var(--dl) infinite,fturn var(--t2) linear infinite}
+@keyframes fturn{to{rotate:360deg}}
+@media(max-width:900px){.fi{--w:34px!important;opacity:.6}.fi.i4,.fi.i8{display:none}.fi.i5{right:6%;top:535px}.fi.i3{display:block;right:6%;top:640px}}
+@media(prefers-reduced-motion:reduce){.fi{animation:none}}
+@media print{.fx{display:none}}
+</style>
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -207,6 +237,16 @@ html.js .ptile.in:hover{transform:translateY(-8px);transition:transform .35s cub
 <section class="hero">
   <div class="wrap">
     <div class="pill">Open to game UI/UX roles / Lahore, Pakistan</div>
+    <div class="fx" aria-hidden="true">
+      <svg class="fi i1" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#FFC53D" stroke="#C98A00" stroke-width="3"/><circle cx="24" cy="24" r="13" fill="none" stroke="#E5A100" stroke-width="3"/><path d="M24 15v18M19 20h7a3 3 0 0 1 0 6h-5a3 3 0 0 0 0 6h7" fill="none" stroke="#C98A00" stroke-width="3" stroke-linecap="round"/></svg>
+      <svg class="fi i2" viewBox="0 0 48 48"><path d="M24 43 6 17l8-10h20l8 10z" fill="#4DD2FF" stroke="#0E8DBF" stroke-width="3" stroke-linejoin="round"/><path d="M6 17h36M24 43 17 17l7-10 7 10z" fill="none" stroke="#0E8DBF" stroke-width="2.5" stroke-linejoin="round"/></svg>
+      <svg class="fi i3" viewBox="0 0 48 48"><path d="M24 42S5 30 5 17a10 10 0 0 1 19-4 10 10 0 0 1 19 4c0 13-19 25-19 25z" fill="#FF5C7A" stroke="#C2264A" stroke-width="3" stroke-linejoin="round"/><path d="M12 15a5 5 0 0 1 5-4" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/></svg>
+      <svg class="fi i4" viewBox="0 0 48 48"><path d="m24 4 6 13 14 2-10 10 3 14-13-7-13 7 3-14L4 19l14-2z" fill="#FFD84D" stroke="#C98A00" stroke-width="3" stroke-linejoin="round"/></svg>
+      <svg class="fi i5" viewBox="0 0 48 48"><path d="M14 6h20v12a10 10 0 0 1-20 0zM14 10H6c0 8 3 12 9 13M34 10h8c0 8-3 12-9 13M24 28v8M15 42h18M18 36h12v6H18z" fill="#FFC53D" stroke="#C98A00" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      <svg class="fi i6" viewBox="0 0 48 48"><path d="M27 3 9 27h13l-3 18 20-26H26z" fill="#B6F25A" stroke="#4E9A10" stroke-width="3" stroke-linejoin="round"/></svg>
+      <svg class="fi i7" viewBox="0 0 48 48"><rect x="6" y="20" width="36" height="22" rx="4" fill="#9B7BFF" stroke="#5B3DF5" stroke-width="3"/><rect x="4" y="13" width="40" height="9" rx="3" fill="#B79EFF" stroke="#5B3DF5" stroke-width="3"/><path d="M24 13v29" stroke="#5B3DF5" stroke-width="3"/><path d="M24 13c-4-9-13-6-9-1m9 1c4-9 13-6 9-1" fill="none" stroke="#5B3DF5" stroke-width="3" stroke-linecap="round"/></svg>
+      <svg class="fi i8" viewBox="0 0 48 48"><circle cx="24" cy="24" r="8" fill="#fff" stroke="#5B6270" stroke-width="3"/><path d="M24 3v7m0 28v7M3 24h7m28 0h7M9 9l5 5m20 20 5 5m0-30-5 5M14 34l-5 5" stroke="#5B6270" stroke-width="5" stroke-linecap="round"/><circle cx="24" cy="24" r="13" fill="none" stroke="#5B6270" stroke-width="5"/></svg>
+    </div>
     <img class="hero-cat" src="img/paw-cat-anim.webp" alt="" aria-hidden="true" width="240" height="307">
     <h1>I design mobile games players <em>understand</em> at a glance.</h1>
     <p class="sub">Muhammad Nauman, senior UI/UX designer and 2D/3D game artist. Menus, stores, icons and HUDs for mobile games, built in Unity so they work the way they were drawn.</p>
@@ -358,6 +398,7 @@ footer{padding:32px 0 48px;text-align:center;color:var(--muted);font-size:14px}
       <h1>Moto Master</h1>
       <div class="meta"><span class="k">UI/UX design</span><span>Offers and store</span><span>Lucky wheel</span><span>Menus</span><span>Avatars</span><span>Icons</span><span>Screw levels</span></div>
       <p>A relaxing 3D mechanical puzzle where players unscrew bolts in the right order, remove panels and rebuild motorcycles piece by piece.</p>
+      <a class="playbtn" data-play="moto-master" href="#" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3c-.3.2-.5.6-.5 1.1v17.2c0 .5.2.9.5 1.1l9.6-9.7L3.6 2.3zm10.3 10.4 2.6 2.6-11.1 6.3 8.5-8.9zm0-1.4L5.4 2.4l11.1 6.3-2.6 2.6zm4.2-.6 2.9 1.6c.8.5.8 1.2 0 1.7l-2.9 1.6-2.9-3 2.9-1.9z"/></svg>Get it on Google Play</a>
     </div>
     <div class="pv-imgs">
         <figure class="reveal"><button class="zoom" type="button" data-cap="Moto Master, title and overview"><img src="img/moto-hero.webp" alt="Moto Master title art and game description" width="1200" height="702" loading="lazy"></button><figcaption>Title and overview</figcaption></figure>
@@ -378,6 +419,7 @@ footer{padding:32px 0 48px;text-align:center;color:var(--muted);font-size:14px}
       <h1>Paw Puzzle</h1>
       <div class="meta"><span class="k">UI/UX design</span><span>Chapters</span><span>Offers and store</span><span>Popups</span><span>HUD</span><span>Icons</span><span>Sprite sheets</span></div>
       <p>A casual screw-puzzle game about restoring cozy rooms. Bright, playful and readable UI with clear reward and offer flows, and consistent buttons, popups and HUD.</p>
+      <a class="playbtn" data-play="paw-puzzle" href="#" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3c-.3.2-.5.6-.5 1.1v17.2c0 .5.2.9.5 1.1l9.6-9.7L3.6 2.3zm10.3 10.4 2.6 2.6-11.1 6.3 8.5-8.9zm0-1.4L5.4 2.4l11.1 6.3-2.6 2.6zm4.2-.6 2.9 1.6c.8.5.8 1.2 0 1.7l-2.9 1.6-2.9-3 2.9-1.9z"/></svg>Get it on Google Play</a>
     </div>
     <div class="pv-imgs">
         <figure class="reveal"><button class="zoom" type="button" data-cap="Paw Puzzle, title and overview"><img src="img/paw-hero.webp" alt="Paw Puzzle game UI/UX title and about-the-game panel" width="1200" height="702" loading="lazy"></button><figcaption>Title and overview</figcaption></figure>
@@ -399,6 +441,7 @@ footer{padding:32px 0 48px;text-align:center;color:var(--muted);font-size:14px}
       <h1>Idle Burger Tycoon</h1>
       <div class="meta"><span class="k">UI/UX design</span><span>Offers and store</span><span>VIP and premium packs</span><span>Icons</span><span>Buttons</span></div>
       <p>A casual idle simulation where players build and manage their own burger factory. Store screens focus on clear packs, bold prices and one obvious button.</p>
+      <a class="playbtn" data-play="idle-burger-tycoon" href="#" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3c-.3.2-.5.6-.5 1.1v17.2c0 .5.2.9.5 1.1l9.6-9.7L3.6 2.3zm10.3 10.4 2.6 2.6-11.1 6.3 8.5-8.9zm0-1.4L5.4 2.4l11.1 6.3-2.6 2.6zm4.2-.6 2.9 1.6c.8.5.8 1.2 0 1.7l-2.9 1.6-2.9-3 2.9-1.9z"/></svg>Get it on Google Play</a>
     </div>
     <div class="pv-imgs">
         <figure class="reveal"><button class="zoom" type="button" data-cap="Idle Burger Tycoon, title and overview"><img src="img/burger-hero.webp" alt="Idle Burger Tycoon title art and game description" width="1200" height="702" loading="lazy"></button><figcaption>Title and overview</figcaption></figure>
@@ -417,6 +460,7 @@ footer{padding:32px 0 48px;text-align:center;color:var(--muted);font-size:14px}
       <h1>TileSort</h1>
       <div class="meta"><span class="k">UI/UX design</span><span>Main screens</span><span>Gameplay</span><span>Level complete</span><span>Out of moves</span><span>UI kit</span></div>
       <p>A match puzzle game with vibrant, chunky tiles on a warm wood board. Every move matters as players match, pair, connect, push and sort tiles to clear each level.</p>
+      <a class="playbtn" data-play="tilesort" href="#" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3c-.3.2-.5.6-.5 1.1v17.2c0 .5.2.9.5 1.1l9.6-9.7L3.6 2.3zm10.3 10.4 2.6 2.6-11.1 6.3 8.5-8.9zm0-1.4L5.4 2.4l11.1 6.3-2.6 2.6zm4.2-.6 2.9 1.6c.8.5.8 1.2 0 1.7l-2.9 1.6-2.9-3 2.9-1.9z"/></svg>Get it on Google Play</a>
     </div>
     <div class="pv-imgs">
         <figure class="reveal"><button class="zoom" type="button" data-cap="TileSort, title and overview"><img src="img/tile-hero.webp" alt="TileSort match puzzle game title and about panel" width="1200" height="702" loading="lazy"></button><figcaption>Title and overview</figcaption></figure>
@@ -437,6 +481,7 @@ footer{padding:32px 0 48px;text-align:center;color:var(--muted);font-size:14px}
       <h1>Mech Robot War</h1>
       <div class="meta"><span class="k">UI/UX design</span><span>Loading</span><span>Robot selection</span><span>Robot details</span><span>HUD</span><span>Results</span><span>Rewards</span></div>
       <p>A 4v4 mech robot battle game. Players pick a robot, check its stats and special ability, fight in the arena, then see top robots, a victory screen with a coin multiplier and a collect reward.</p>
+      <a class="playbtn" data-play="mech-robot-war" href="#" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3c-.3.2-.5.6-.5 1.1v17.2c0 .5.2.9.5 1.1l9.6-9.7L3.6 2.3zm10.3 10.4 2.6 2.6-11.1 6.3 8.5-8.9zm0-1.4L5.4 2.4l11.1 6.3-2.6 2.6zm4.2-.6 2.9 1.6c.8.5.8 1.2 0 1.7l-2.9 1.6-2.9-3 2.9-1.9z"/></svg>Get it on Google Play</a>
     </div>
     <div class="pv-imgs">
         <figure class="reveal"><button class="zoom" type="button" data-cap="Mech Robot War, loading screen"><img src="img/mech-loading.webp" alt="Mech Robot War loading screen with three robots" width="1200" height="675" loading="lazy"></button><figcaption>Loading screen</figcaption></figure>

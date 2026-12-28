@@ -198,6 +198,15 @@ html.js .ptile.in:hover{transform:translateY(-8px);transition:transform .35s cub
 @media(prefers-reduced-motion:reduce){.fi{animation:none}}
 @media print{.fx{display:none}}
 </style>
+<style>
+.ptile:has(.gp) .go{display:none}
+.ptile .gp{display:inline-flex;align-items:center;gap:6px;margin-top:-4px;padding:7px 14px;border-radius:999px;background:#111;color:#fff;font-size:13px;font-weight:700;cursor:pointer;transition:transform .25s,background .25s}
+.ptile .gp:hover,.ptile .gp:focus-visible{transform:translateY(-2px);background:var(--violet);outline:none}
+</style>
+<script>
+document.addEventListener('click',function(e){var g=e.target.closest&&e.target.closest('.gp');if(g){e.preventDefault();e.stopPropagation();window.open(g.dataset.href,'_blank','noopener')}},true);
+document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('gp')){e.preventDefault();e.stopPropagation();window.open(e.target.dataset.href,'_blank','noopener')}},true);
+</script>
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -292,6 +301,7 @@ html.js .ptile.in:hover{transform:translateY(-8px);transition:transform .35s cub
         <span class="icon"><span class="ph" aria-hidden="true">P</span><img src="img/icons/paw-puzzle.webp" alt="" width="256" height="256" loading="lazy" onerror="this.remove()"></span>
         <span class="nm">Paw Puzzle</span>
         <span class="go">View project &rarr;</span>
+        <span class="gp" role="link" tabindex="0" data-href="https://play.google.com/store/apps/details?id=com.al.paw.puzzle" aria-label="Open paw puzzle on Google Play"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3c-.3.2-.5.6-.5 1.1v17.2c0 .5.2.9.5 1.1l9.6-9.7L3.6 2.3zm10.3 10.4 2.6 2.6-11.1 6.3 8.5-8.9zm0-1.4L5.4 2.4l11.1 6.3-2.6 2.6zm4.2-.6 2.9 1.6c.8.5.8 1.2 0 1.7l-2.9 1.6-2.9-3 2.9-1.9z"/></svg>Google Play</span>
       </a>
       <a class="ptile proj p3 reveal" id="moto-master" href="#p-moto-master" aria-label="Moto Master, open project">
         <span class="icon"><span class="ph" aria-hidden="true">M</span><img src="img/icons/moto-master.webp" alt="" width="256" height="256" loading="lazy" onerror="this.remove()"></span>
@@ -302,6 +312,7 @@ html.js .ptile.in:hover{transform:translateY(-8px);transition:transform .35s cub
         <span class="icon"><span class="ph" aria-hidden="true">I</span><img src="img/icons/idle-burger-tycoon.webp" alt="" width="256" height="256" loading="lazy" onerror="this.remove()"></span>
         <span class="nm">Idle Burger Tycoon</span>
         <span class="go">View project &rarr;</span>
+        <span class="gp" role="link" tabindex="0" data-href="https://play.google.com/store/apps/details?id=com.al.idle.burger" aria-label="Open idle burger tycoon on Google Play"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3c-.3.2-.5.6-.5 1.1v17.2c0 .5.2.9.5 1.1l9.6-9.7L3.6 2.3zm10.3 10.4 2.6 2.6-11.1 6.3 8.5-8.9zm0-1.4L5.4 2.4l11.1 6.3-2.6 2.6zm4.2-.6 2.9 1.6c.8.5.8 1.2 0 1.7l-2.9 1.6-2.9-3 2.9-1.9z"/></svg>Google Play</span>
       </a>
       <a class="ptile proj p4 reveal" id="tilesort" href="#p-tilesort" aria-label="TileSort, open project">
         <span class="icon"><span class="ph" aria-hidden="true">T</span><img src="img/icons/tilesort.webp" alt="" width="256" height="256" loading="lazy" onerror="this.remove()"></span>
